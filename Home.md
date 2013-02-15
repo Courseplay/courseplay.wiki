@@ -2,5 +2,7 @@
 
 ### Willkommen bei Courseplay // Welcome to Courseplay
 
-[[Deutsch|Home Deutsch]]
-[[English|Home English]]
+[<img src="https://i.minus.com/ibooJbJSjha12P.png">](Home Deutsch)
+[<img src="https://i.minus.com/iyMurlFPoGsbp.png">](Home English)
+
+(Yay for stereotypes!)
