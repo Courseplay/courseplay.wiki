@@ -1,5 +1,3 @@
-## Changelog
-
 ### Änderungen seit Version 3.12
 * Konvertierung auf LS 2013
 * Unterstützung mehrerer Abkippseiten beim Hänger
