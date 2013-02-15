@@ -1,4 +1,7 @@
-Welcome to the Courseplay wiki!
+## Willkommen bei CourseplayWelcome to Courseplay
 
-[Changelog](https://github.com/netjungle/courseplay/wiki/Changelog)
+***
+
+[Deutsch](https://github.com/netjungle/courseplay/wiki/Home-(Deutsch))
+[English](https://github.com/netjungle/courseplay/wiki/Home-(English))
 
