@@ -5,4 +5,4 @@
 [<img src="https://i.minus.com/ibooJbJSjha12P.png">](Home Deutsch)
 [<img src="https://i.minus.com/iyMurlFPoGsbp.png">](Home English)
 
-(Yay for stereotypes!)
+_(Yay for stereotypes!)_
