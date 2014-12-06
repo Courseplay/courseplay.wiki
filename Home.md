@@ -5,9 +5,10 @@
 
 ### How to provide a nice and sexy bug report:
 
-0. Write in English. We have users (and developers) from all over the world. And by writing in English, you help them (and us) understand and maybe even contributing to the solution.
-1. Be descriptive and clear: use a clear title without writing a whole novel. In the text area, describe the situation as precise as possible.
-2. Post the *complete* game log:
+1. Check if your problem has already been reported by someone else. If so, contribute to that issue instead of creating a new one.
+2. Write in English. We have users (and developers) from all over the world. And by writing in English, you help them (and us) understand and maybe even contributing to the solution.
+3. Be descriptive and clear: use a clear title without writing a whole novel. In the text area, describe the situation as precise as possible.
+4. Post the *complete* game log:
   1. You can find it in the following directory:
     - **Windows** (_7 and above_): `C:\Users\[YOUR USER NAME]\Documents\My Games\FarmingSimulator2015\log.txt`
     - **Mac:**
@@ -18,5 +19,5 @@
   2. Upload the log:<br />
      Go to [Gist](https://gist.github.com/) or [Pastebin](http://pastebin.com/), and add your log content by either using copy and paste, or dragging the log.txt file into the text area *(Gist only)*.
   3. Post the link to your log in the issue.
-3. Tell us the Courseplay version you're using. You can find it either in the game's log (*### Courseplay: initialized 37/37 files (__v4.00.0158__)*), or ingame in the bottom right corner of the Courseplay hud.
-4. Tell us which map and which mods you are using.
+5. Tell us the Courseplay version you're using. You can find it either in the game's log (*### Courseplay: initialized 37/37 files (__v4.00.0158__)*), or ingame in the bottom right corner of the Courseplay hud.
+6. Tell us which map and which mods you are using.

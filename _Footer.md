@@ -1,1 +1,1 @@
-Courseplay: [Bug tracker](https://www.pivotaltracker.com/projects/675867#) | [WIP Area (German)](http://www.modhoster.de/projects/courseplay)
+[Bug tracker](https://www.pivotaltracker.com/projects/675867#)
