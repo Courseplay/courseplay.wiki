@@ -12,10 +12,10 @@
 5. Post the *complete* game log:
     1. You can find it in the following directory:
         - **Windows** (_7 and above_):<br />
-	  `C:\Users\[YOUR USER NAME]\Documents\My Games\FarmingSimulator2015\log.txt`
+	  `C:\Users\[YOUR USER NAME]\Documents\My Games\FarmingSimulator2017\log.txt`
         - **Mac:**
             - *Mac OS X Download/DVD/Steam-Version:*<br />
-        `/Users/[YOUR USER NAME]/Library/Application Support/FarmingSimulator2015/log.txt`
+        `/Users/[YOUR USER NAME]/Library/Application Support/FarmingSimulator2017/log.txt`
             - *Mac OS X AppStore-Version (Mac OS X 10.7 and newer):*<br />
         `/Users/<your username>/Library/Containers/com.focus-home.farmingsim2015/Data/Library/Application Support/FarmingSimulator2015/log.txt`
     2. Upload the log:<br />
@@ -23,3 +23,11 @@
     3. Post the link to your log in the issue.
 6. Tell us the Courseplay version you're using. You can find it either in the game's log (*### Courseplay: initialized 37/37 files (__v4.00.0158__)*), or ingame in the bottom right corner of the Courseplay hud.
 7. Tell us which map and which mods you are using.
+8. Sometimes the devs won't be able to reproduce the problem or it would take too much time to set up the problem scenario. In this case we'll ask you to post more information:
+    1. Try reproducing your problem with the stock vehicles and equipment, no mods.
+    2. Make sure you save all courses used by your vehicles involved in the problem.
+    3. Save your game *before* the problem occurs then exit the game.
+    4. From your game folder (see above) zip (compress) the CoursePlay_Courses folder and the appropriate savegame folder (if you saved your game in Savegame 8 the folder will be savegame8) and upload it to [Gist](https://gist.github.com/).
+    5. Post a link to the uploaded file in the issue
+    6. Tell us which saved course to load for which vehicle and how to reproduce the problem from the saved game.
+    7. If you absolutely could not reproduce it with the stock vehicles, post a link to the mods.
