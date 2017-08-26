@@ -26,7 +26,7 @@
 8. Sometimes the devs won't be able to reproduce the problem or it would take too much time to set up the problem scenario. In this case we'll ask you to post more information:
     1. Try reproducing your problem with the stock vehicles and equipment, no mods.
     2. Make sure you save all courses used by your vehicles involved in the problem.
-    3. Save your game *before* the problem occurs then exit the game.
+    3. Save your game __before__ the problem occurs then exit the game.
     4. From your game folder (see above) zip (compress) the CoursePlay_Courses folder and the appropriate savegame folder (if you saved your game in Savegame 8 the folder will be savegame8) and upload it to [Gist](https://gist.github.com/).
     5. Post a link to the uploaded file in the issue
     6. Tell us which saved course to load for which vehicle and how to reproduce the problem from the saved game.
