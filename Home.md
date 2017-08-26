@@ -30,4 +30,5 @@
     4. From your game folder (see above) zip (compress) the `CoursePlay_Courses` folder and the appropriate `savegame` folder (if you saved your game in Savegame 8 the folder will be `savegame8`) and upload it to [Gist](https://gist.github.com/).
     5. Post a link to the uploaded file in the issue
     6. Tell us which saved course to load for which vehicle and how to reproduce the problem from the saved game.
-    7. If you absolutely could not reproduce it with the stock vehicles, post a link to the mods.
+    7. If you are not using the stock maps, post a link to the map you are using.
+    8. If you absolutely could not reproduce it with the stock vehicles, post a link to the mods.
