@@ -6,10 +6,11 @@
 ### How to provide a nice and sexy bug report:
 
 1. Always update to the latest build and check if the problem really still exists before reporting issues.
-2. Check if your problem has already been reported by someone else. If so, contribute to that issue instead of creating a new one.
-3. Write in English. We have users (and developers) from all over the world. And by writing in English, you help them (and us) understand and maybe even contributing to the solution.
-4. Be descriptive and clear: use a clear title without writing a whole novel. In the text area, describe the situation as precise as possible.
-5. Post the *complete* game log:
+2. Check [#2231](https://github.com/Courseplay/courseplay/issues/2231) to see if you are using an unsupported mod. If so try again without the mod.
+3. Check if your problem has already been reported by someone else. If so, contribute to that issue instead of creating a new one. 
+4. Write in English. We have users (and developers) from all over the world. And by writing in English, you help them (and us) understand and maybe even contributing to the solution.
+5. Be descriptive and clear: use a clear title without writing a whole novel. In the text area, describe the situation as precise as possible.
+6. Post the *complete* game log:
     1. You can find it in the following directory:
         - **Windows** (_7 and above_):<br />
 	  `C:\Users\[YOUR USER NAME]\Documents\My Games\FarmingSimulator2017\log.txt`
@@ -21,9 +22,9 @@
     2. Upload the log:<br />
      Go to [Gist](https://gist.github.com/) or [Pastebin](http://pastebin.com/), and add your log content by either using copy and paste, or dragging the log.txt file into the text area *(Gist only)*.
     3. Post the link to your log in the issue.
-6. Tell us the Courseplay version you're using. You can find it either in the game's log (*### Courseplay: initialized 37/37 files (__v4.00.0158__)*), or ingame in the bottom right corner of the Courseplay hud.
-7. Tell us which map and which mods you are using.
-8. Sometimes the devs won't be able to reproduce the problem or it would take too much time to set up the problem scenario. In this case we'll ask you to post more information:
+7. Tell us the Courseplay version you're using. You can find it either in the game's log (*### Courseplay: initialized 37/37 files (__v4.00.0158__)*), or ingame in the bottom right corner of the Courseplay hud.
+8. Tell us which map and which mods you are using.
+9. Sometimes the devs won't be able to reproduce the problem or it would take too much time to set up the problem scenario. In this case we'll ask you to post more information:
     1. Try reproducing your problem with the stock vehicles and equipment, no mods.
     2. Make sure you save all courses used by your vehicles involved in the problem.
     3. Save your game __before__ the problem occurs then exit the game.
