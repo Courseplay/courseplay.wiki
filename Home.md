@@ -36,6 +36,6 @@
 
 ### How to post your field definitions
 To troubleshoot fieldwork course generator issues the devs may need your field definitions. 
-1. Make sure you have the developer console enabled (google it, or see [this video](https://www.youtube.com/watch?v=WKYBoKjlXGY)
+1. Make sure you have the developer console enabled (google it, or see [this video](https://www.youtube.com/watch?v=WKYBoKjlXGY))
 2. Activate the console (tilde/backtick key twice above the TAB) and type in cpSaveAllFields
 3. Courseplay writes a file named cpFields.xml to the CoursePlay_Courses/ folder (in the game folder). Post this file in the issue and tell us course generator settings including work width and the *number* of the field you are having problems with. 
