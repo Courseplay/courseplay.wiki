@@ -33,3 +33,9 @@
     6. Tell us which saved course to load for which vehicle and how to reproduce the problem from the saved game.
     7. If you are not using the stock maps, post a link to the map you are using.
     8. If you absolutely could not reproduce it with the stock vehicles, post a link to the mods.
+
+### How to post your field definitions
+To troubleshoot fieldwork course generator issues the devs may need your field definitions. 
+1. Make sure you have the developer console enabled (google it, or see [this video](https://www.youtube.com/watch?v=WKYBoKjlXGY)
+2. Activate the console (tilde/backtick key twice above the TAB) and type in cpSaveAllFields
+3. Courseplay writes a file named cpFields.xml to the CoursePlay_Courses/ folder (in the game folder). Post this file in the issue and tell us course generator settings including work width and the *number* of the field you are having problems with. 
