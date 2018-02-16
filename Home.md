@@ -24,7 +24,10 @@
     3. Post the link to your log in the issue.
 7. Tell us the Courseplay version you're using. You can find it either in the game's log (*### Courseplay: initialized 37/37 files (__v4.00.0158__)*), or ingame in the bottom right corner of the Courseplay hud.
 8. Tell us which map and which mods you are using.
-9. Sometimes the devs won't be able to reproduce the problem or it would take too much time to set up the problem scenario. In this case we'll ask you to post more information:
+
+### How to Post a Savegame
+
+Sometimes the devs won't be able to reproduce the problem or it would take too much time to set up the problem scenario. In this case we'll ask you to post more information:
     1. Try reproducing your problem with the stock vehicles and equipment, no mods.
     2. Make sure you save all courses used by your vehicles involved in the problem.
     3. Save your game __before__ the problem occurs then exit the game.
@@ -34,7 +37,7 @@
     7. If you are not using the stock maps, post a link to the map you are using.
     8. If you absolutely could not reproduce it with the stock vehicles, post a link to the mods.
 
-### How to post your field definitions
+### How to Post Your Field Definitions
 To troubleshoot fieldwork course generator issues the devs may need your field definitions. 
 1. Make sure you have the developer console enabled (google it, or see [this video](https://www.youtube.com/watch?v=WKYBoKjlXGY))
 2. Activate the console (tilde/backtick key twice above the TAB) and type in cpSaveAllFields
