@@ -27,15 +27,15 @@
 
 ### How to Post a Savegame
 
-Sometimes the devs won't be able to reproduce the problem or it would take too much time to set up the problem scenario. In this case we'll ask you to post more information:
-    1. Try reproducing your problem with the stock vehicles and equipment, no mods.
-    2. Make sure you save all courses used by your vehicles involved in the problem.
-    3. Save your game __before__ the problem occurs then exit the game.
-    4. From your game folder (see above) zip (compress) the `CoursePlay_Courses` folder and the appropriate `savegame` folder (if you saved your game in Savegame 8 the folder will be `savegame8`) and upload it to [Gist](https://gist.github.com/).
-    5. Post a link to the uploaded file in the issue
-    6. Tell us which saved course to load for which vehicle and how to reproduce the problem from the saved game.
-    7. If you are not using the stock maps, post a link to the map you are using.
-    8. If you absolutely could not reproduce it with the stock vehicles, post a link to the mods.
+Sometimes the devs won't be able to reproduce the problem or it would take too much time to set up the problem scenario. In this case we'll ask you to post more information:<br />
+    1. Try reproducing your problem with the stock vehicles and equipment, no mods.<br />
+    2. Make sure you save all courses used by your vehicles involved in the problem.<br />
+    3. Save your game __before__ the problem occurs then exit the game.<br />
+    4. From your game folder (see above) zip (compress) the `CoursePlay_Courses` folder and the appropriate `savegame` folder (if you saved your game in Savegame 8 the folder will be `savegame8`) and upload it to [Gist](https://gist.github.com/).<br />
+    5. Post a link to the uploaded file in the issue<br />
+    6. Tell us which saved course to load for which vehicle and how to reproduce the problem from the saved game.<br />
+    7. If you are not using the stock maps, post a link to the map you are using.<br />
+    8. If you absolutely could not reproduce it with the stock vehicles, post a link to the mods.<br />
 
 ### How to Post Your Field Definitions
 To troubleshoot fieldwork course generator issues the devs may need your field definitions. 
