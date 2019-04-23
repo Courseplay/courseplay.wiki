@@ -13,15 +13,16 @@
 6. Post the *complete* game log:
     1. You can find it in the following directory:
         - **Windows** (_7 and above_):<br />
-	  `C:\Users\[YOUR USER NAME]\Documents\My Games\FarmingSimulator2017\log.txt`
+	  `C:\Users\[YOUR USER NAME]\Documents\My Games\FarmingSimulator2019\log.txt`
         - **Mac:**
             - *Mac OS X Download/DVD/Steam-Version:*<br />
-        `/Users/[YOUR USER NAME]/Library/Application Support/FarmingSimulator2017/log.txt`
+        `/Users/[YOUR USER NAME]/Library/Application Support/FarmingSimulator2019/log.txt`
             - *Mac OS X AppStore-Version (Mac OS X 10.7 and newer):*<br />
-        `/Users/<your username>/Library/Containers/com.focus-home.farmingsim2015/Data/Library/Application Support/FarmingSimulator2015/log.txt`
+        `/Users/<your username>/Library/Containers/com.focus-home.farmingsim2019/Data/Library/Application Support/FarmingSimulator2019/log.txt`
     2. Upload the log:<br />
      Go to [Gist](https://gist.github.com/) or [Pastebin](http://pastebin.com/), and add your log content by either using copy and paste, or dragging the log.txt file into the text area *(Gist only)*.
     3. Post the link to your log in the issue.
+    4. You can also drag and drop the log.txt into the Commentbox.
 7. Tell us the Courseplay version you're using. You can find it either in the game's log (*### Courseplay: initialized 37/37 files (__v4.00.0158__)*), or ingame in the bottom right corner of the Courseplay hud.
 8. Tell us which map and which mods you are using.
 
