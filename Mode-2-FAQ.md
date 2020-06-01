@@ -7,3 +7,4 @@ First make sure you have the side offset set to auto in the HUD. If that does no
 Try turning off 'Fruit avoidance' in the unloader's HUD. If it then **does** drive to combine then:
 * either the combine's pipe was in the fruit. If you don't turn 'Fruit avoidance' **ON**, the combine won't pull back and away for the fruit to make room for the unloader. Turn 'Fruit avoidance' **ON** for the combine in the HUD.
 * or, there's fruit somewhere else which prevents the patfinding to find a clear path to the combine. Try moving your unloader a few meters.
+* or, you have a manual side offset for the combine, so although the pipe isn't in the fruit, the offset position would be. See [above](###My-trailer-is-not-under-the-pipe/hits-the-pipe)
