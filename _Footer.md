@@ -1,1 +1,0 @@
-[Bug tracker](https://www.pivotaltracker.com/projects/675867#)
