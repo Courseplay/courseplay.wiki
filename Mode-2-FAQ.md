@@ -21,8 +21,10 @@ on -> Pathfinder will check for a save way to the Combine and tries to find a wa
 
 ### Wie die Fruchtumfahrung funktioniert
 
-Fruchtumfahrung beim Drescher aus -> Drescher baut keine Tasche, macht kein Manöver aus der Frucht, holt den Abfahrer auch wenn das Rohr in der Frucht ist.
-Fruchtumfahrung beim Drescher an -> Drescher baut sich taschen wenn er voll wird bevor er bei 99% ist unddas Rohr außerhalb der Frucht ist und nur erst dann ruft er den Abfahrer.
+* Fruchtumfahrung beim Drescher
+aus -> Drescher baut keine Tasche, macht kein Manöver aus der Frucht, holt den Abfahrer auch wenn das Rohr in der Frucht ist.
+an -> Drescher baut sich taschen wenn er voll wird bevor er bei 99% ist unddas Rohr außerhalb der Frucht ist und nur erst dann ruft er den Abfahrer.
 
-Fruchtumfahrung beim Abfahrer aus -> Pathfinder ignoriert die Frucht und fährt auf direktem Weg zum Drescher, eben ohne Fruchtumfahrung.
-Fruchtumfahrung beim Abfahrer an -> Pathfinder sucht den besten Weg zum Drescher und berücksichtigt die noch stehende Frucht und umfährt diese, allerdings wird es nach einigen Iterationen auch ignoriert, da es sonst zu lange dauern könnte.
+* Fruchtumfahrung beim Abfahrer
+aus -> Pathfinder ignoriert die Frucht und fährt auf direktem Weg zum Drescher, eben ohne Fruchtumfahrung.
+an -> Pathfinder sucht den besten Weg zum Drescher und berücksichtigt die noch stehende Frucht und umfährt diese, allerdings wird es nach einigen Iterationen auch ignoriert, da es sonst zu lange dauern könnte.
