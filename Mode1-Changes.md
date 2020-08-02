@@ -1,7 +1,7 @@
 There are some changes made to Mode1, load on Startpoint or Trigger.
 Beside the Scripting is now more based on GIANTS Code, we also added a feature.
 
-- Now you can press on the text 'add new fillType' to choose a filltype you want to load.
+- You can now press on the text 'add new fillType' to choose a filltype you want to load.
 - That fillType gets added to a list, for up to 5 fillTypes.
 - Each fillType got it's own RunCounter, where you can say, how many times it have to load this fillType.
 - You can move the filltype up and down in the list or delete it.
