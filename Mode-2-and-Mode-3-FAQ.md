@@ -9,15 +9,25 @@ Try turning off 'Fruit avoidance' in the **unloader's** HUD. If it then **does**
 * or, there's fruit somewhere else which prevents the patfinding to find a clear path to the combine. Try moving your unloader a few meters.
 * or, you have a manual side offset for the combine, so although the pipe isn't in the fruit, the offset position would be. See [above](###My-trailer-is-not-under-the-pipe/hits-the-pipe)
 
-### How does avoid fruit work
+### My unloader does not drive to the combine while the combine is working on the first headland
 
-* Avoid Fruit for Combine:
-off -> Combine doesn't make a pocket and won't reverse out of the fruit to get the pipe out of fruit and make room for Mode2/Mode3 driver. This results in Combine can call Mode2/Mode3 driver into the fruit.
-on -> Combine will make pockets when almost full to have a save place for the Mode2/Mode3 Driver and will only call it when pipe is not in the fruit.
+With the 'Unload harvester on first headland' disabled (on the combine's advanced settings page), the unloader will wait until the combine is full
+and makes a pocket to allow the unloader drive to the combine on the field (the just harvested headland). If you don't like this, enable 
+'Unload harvester on first headland'.
 
-* Avoid Fruit for Mode2/Mode3 Driver:
-off -> Pathfinder generates a direct path to the Combine and ignores the fruit.
-on -> Pathfinder will check for a save way to the Combine and tries to find a way arround the fruit. After a few tries, avoid fruit will be ignored to not result in to long pathfinding.
+### My unloader hits a fence or tree while unloading a combine on the first headland
+
+Disable 'Unload harvester on first headland' on the combine's advanced settings page. 
+
+### How 'Avoid fruit' works
+
+* Avoid fruit for combine:
+off -> Combine doesn't make a pocket and won't reverse out of the fruit to get the pipe out of fruit and make room for Mode2/Mode3 driver. As a result, the combine may call Mode2/Mode3 driver into the fruit.
+on -> Combine will make pockets when almost full to have a safe place for the Mode2/Mode3 driver and will only call it when pipe is not in the fruit.
+
+* Avoid Fruit for Mode2/Mode3 driver:
+off -> Pathfinder generates a direct path to the combine and ignores the fruit.
+on -> Pathfinder will check for a safe way to the combine and tries to find a way around the fruit. After a few tries, avoid fruit will be ignored to not result in to0 long pathfinding.
 
 ### Wie die Fruchtumfahrung funktioniert
 
