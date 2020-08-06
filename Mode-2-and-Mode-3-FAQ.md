@@ -19,6 +19,17 @@ and makes a pocket to allow the unloader drive to the combine on the field (the 
 
 Disable 'Unload harvester on first headland' on the combine's advanced settings page. 
 
+### What is deactivated/doesn't work for now: ###
+- Multiple unloaders. You can assign more than one, but they may not be able to handle conflicts in a civilized manner.
+- Combines/choppers have to be driven by a Courseplay helper. We aren't sure yet if we want to allow other (or manual) drivers, we'll see.
+
+### How does it work: ###
+- Be in a tractor with trailer that can use Mode 2
+- Open the Combine Management page in the HUD
+- Check the box with the combine you want to unload
+- Select 'Unload' as a starting point to wait for the combine requesting an unloader, any of the other option will make you start on the unload course
+- This Video of our Testsavegame might help you: https://youtu.be/PiUWD8ki8l4
+
 ### How 'Avoid fruit' works
 
 * Avoid fruit for combine:
@@ -38,3 +49,7 @@ an -> Drescher baut sich taschen wenn er voll wird bevor er bei 99% ist unddas R
 * Fruchtumfahrung beim Abfahrer
 aus -> Pathfinder ignoriert die Frucht und fährt auf direktem Weg zum Drescher, eben ohne Fruchtumfahrung.
 an -> Pathfinder sucht den besten Weg zum Drescher und berücksichtigt die noch stehende Frucht und umfährt diese, allerdings wird es nach einigen Iterationen auch ignoriert, da es sonst zu lange dauern könnte.
+
+### Mode 2 worked fine in FS17, why did we change it? ###
+
+Courseplay evolved and grew through many years and as many long running projects in the IT world, it became unmaintainable due to the tight coupling, no coherence and minimal encapsulation. Unmaintainable code means everything takes a lot longer than it should be, no new developers will want to touch the code as they fear they'll break something and it is a lot harder to add new features. We hope this will now change, just bear with us, on the long term it will pay off both for you, the users and for us, the developers.
