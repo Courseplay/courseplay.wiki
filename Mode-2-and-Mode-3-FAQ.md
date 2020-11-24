@@ -20,7 +20,6 @@ and makes a pocket to allow the unloader drive to the combine on the field (the 
 Disable 'Unload harvester on first headland' on the combine's advanced settings page. 
 
 ### What is deactivated/doesn't work for now: ###
-- Multiple unloaders. You can assign more than one, but they may not be able to handle conflicts in a civilized manner.
 - Combines/choppers have to be driven by a Courseplay helper. We aren't sure yet if we want to allow other (or manual) drivers, we'll see.
 
 ### How does it work: ###
