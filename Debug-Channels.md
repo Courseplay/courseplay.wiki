@@ -30,3 +30,5 @@ We might ask you for other channels that doesn't seem to make much sense to you,
 - Debug channel 22 = other
 - Debug channel 23 = AIDriver common
 - Debug channel 24 = activate cyclic prints (to prevent spamming the log if not necessary e.g. raycasts)
+
+![Debugchannel on the HUD](https://user-images.githubusercontent.com/27344744/113479641-8a371800-9490-11eb-866e-6cfbe5c43234.png)
