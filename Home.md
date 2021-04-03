@@ -10,7 +10,7 @@
 3. Check if your problem has already been reported by someone else. If so, contribute to that issue instead of creating a new one. 
 4. Write in English. We have users (and developers) from all over the world. And by writing in English, you help them (and us) understand and maybe even contributing to the solution.
 5. Be descriptive and clear: use a clear title without writing a whole novel. In the text area, describe the situation as precise as possible.
-6. If you want to be nice, you can activate some [debug channels](Debugchannels) so we have more information in the log to work with.
+6. If you want to be nice, you can activate some [debug channels](Debug-Channels) so we have more information in the log to work with.
 7. Post the *complete* game log:
     1. You can find it in the following directory:
         - **Windows** (_7 and above_):<br />
