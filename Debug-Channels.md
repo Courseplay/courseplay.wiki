@@ -1,5 +1,7 @@
 Debug channels are used to add debug information to the log file so we can better troubleshoot issues. You can turn on and off the debug channels in the HUD:
 
+![Debugchannel on the HUD](https://user-images.githubusercontent.com/27344744/113479641-8a371800-9490-11eb-866e-6cfbe5c43234.png?s=50)
+
 The first 10 channels correspond the drive modes.
 Then, for each mode and situation, we have additional channels, for example, if something is wrong with finding a path in Mode 2,
 we would need channel 2 for Mode 2 and channel 11 activated for the pathfinder.
@@ -30,5 +32,3 @@ We might ask you for other channels that doesn't seem to make much sense to you,
 - Debug channel 22 = other
 - Debug channel 23 = AIDriver common
 - Debug channel 24 = activate cyclic prints (to prevent spamming the log if not necessary e.g. raycasts)
-
-![Debugchannel on the HUD](https://user-images.githubusercontent.com/27344744/113479641-8a371800-9490-11eb-866e-6cfbe5c43234.png)
