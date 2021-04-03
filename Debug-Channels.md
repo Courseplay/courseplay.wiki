@@ -1,7 +1,8 @@
+Debug channels are used to add debug information to the log file so we can better troubleshoot issues. You can turn on and off the debug channels in the HUD:
 
-The first 10 channels are corresponding to the Drive Modes, to make that more logic.
-Then for each mode and situation, we have additional debugchannels, like if something is wrong with finding a path on Mode2,
-we would need Channel 2 for Mode 2 and Channel 11 for the Pathfinder.
+The first 10 channels correspond the drive modes.
+Then, for each mode and situation, we have additional channels, for example, if something is wrong with finding a path in Mode 2,
+we would need channel 2 for Mode 2 and channel 11 activated for the pathfinder.
 We might ask you for other Channels that doesn't seem to make much sence to you, but sometimes, some hidden Informations gets revealed.
 
 - Debugchannel 1 = Mode1 - grain transport
