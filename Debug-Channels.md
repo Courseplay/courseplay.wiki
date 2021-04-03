@@ -1,6 +1,5 @@
-# These are our debugchannel.
 
-The 1st 10 channels are corresponding to the Drive Modes, to make that more logic.
+The first 10 channels are corresponding to the Drive Modes, to make that more logic.
 Then for each mode and situation, we have additional debugchannels, like if something is wrong with finding a path on Mode2,
 we would need Channel 2 for Mode 2 and Channel 11 for the Pathfinder.
 We might ask you for other Channels that doesn't seem to make much sence to you, but sometimes, some hidden Informations gets revealed.
